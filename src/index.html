@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Study Night - Minimal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="side-menu">
+      <nav>
+        <ul>
+          <li><a href="#" id="nav-home" data-cy="nav-home">Home</a></li>
+          <li><a href="#" id="nav-cardset" data-cy="nav-cardset">Card Set</a></li>
+          <li><a href="#" id="nav-about" data-cy="nav-about">About</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="app">
+      <section id="home" class="page">
+        <h1>Home</h1>
+        <p>Welcome to Study Night (demo)</p>
+      </section>
+
+      <section id="cardsets" class="page hidden">
+        <h1>Card Sets</h1>
+        <button id="create-set-btn">Create Set</button>
+
+        <form id="create-set-form" class="form hidden" data-cy="create-set-form">
+          <label>Set Title <input type="text" name="title" data-cy="create-set-title" /></label>
+          <button type="submit" data-cy="create-set-submit">Create</button>
+          <p class="error" data-cy="create-set-error" hidden>Title cannot be empty.</p>
+        </form>
+
+        <div id="sets-list"></div>
+      </section>
+
+      <section id="about" class="page hidden">
+        <h1>About</h1>
+        <p>This is the about page.</p>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
